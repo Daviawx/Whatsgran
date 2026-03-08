@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mini Chat App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+
+    <!-- Tela de Login -->
+    <div id="login-screen" class="screen">
+      <h1>Entrar no Chat</h1>
+      <input type="text" id="username-input" placeholder="Digite seu nome" />
+      <button id="login-button">Entrar</button>
+    </div>
+
+    <!-- Tela de Chat -->
+    <div id="chat-screen" class="screen hidden">
+      <header class="chat-header">
+        <div>
+          <h2>Chat Global (LOCAL)</h2>
+          <p id="current-user"></p>
+        </div>
+        <button id="logout-button">Sair</button>
+      </header>
+
+      <main id="messages-container"></main>
+
+      <form id="message-form">
+        <input 
+          type="text" 
+          id="message-input" 
+          placeholder="Digite uma mensagem..." 
+          autocomplete="off"
+        />
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
